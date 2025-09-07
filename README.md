@@ -2,7 +2,7 @@
 
 A modern, responsive trading application built with Vue.js that displays the latest symbols and market data for your trading interests.
 
-## Features
+## Features of this app
 
 - 📊 **Real-time Market Data Display** - View latest stock symbols with current prices, changes, and market data
 - 🔍 **Symbol Search** - Search through symbols and company names
